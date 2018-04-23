@@ -48,6 +48,108 @@ uint8_t i_disp0 - Units display
 
 void.
 
+### displayString()
+**Description**
+
+Displays string argument positions 0 and 1 on the 7 segment display.
+
+**Syntax**
+
+segmentDisplay.displayString("string")
+
+**Parameters**
+
+string s - String with characters to display.
+
+**Returns**
+
+void.
+
+### displayInt()
+**Description**
+
+Displays integer argument on the 7 segment display.
+
+**Syntax**
+
+segmentDisplay.displayString(integer)
+
+**Parameters**
+
+int num - Integer number to display.
+
+**Returns**
+
+void.
+
+### displayPos0()
+**Description**
+
+Displays argument on the 7 segment display units position.
+
+**Syntax**
+
+segmentDisplay.displayPos0(integer)
+
+**Parameters**
+
+uint8_t i_disp0 - Argument to display.
+
+**Returns**
+
+void.
+
+### displayPos1()
+**Description**
+
+Displays argument on the 7 segment display decades position.
+
+**Syntax**
+
+segmentDisplay.displayPos1(integer)
+
+**Parameters**
+
+uint8_t i_disp1 - Argument to display.
+
+**Returns**
+
+void.
+
+### displayChar0()
+**Description**
+
+Displays character on the 7 segment display units position.
+
+**Syntax**
+
+segmentDisplay.displayChar0(integer)
+
+**Parameters**
+
+char c_disp0 - Character to display.
+
+**Returns**
+
+void.
+
+### displayChar1()
+**Description**
+
+Displays character on the 7 segment display decades position.
+
+**Syntax**
+
+segmentDisplay.displayChar1(integer)
+
+**Parameters**
+
+char c_disp1 - Character to display.
+
+**Returns**
+
+void.
+
 ## Private Functions
 ### begin()
 **Description**
