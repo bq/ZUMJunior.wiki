@@ -1,4 +1,6 @@
-Welcome to the ZUMJunior wiki!
+Welcome to the **ZUMJunior** wiki!
+
+This wiki is the main source of documentation for developers working with (or contributing to) the Zum Junior project. If this is your first time hearing about ZUM Junior, we recommend starting with the ZUM Junior website and the [bMaker website](http://bmaker.es/).
 
 ZUM Junior kit is made of the following components:
 * ZUM Junior board.
@@ -9,3 +11,7 @@ ZUM Junior kit is made of the following components:
 * 1 Multi sensor module (ambient light and proximity sensor, color sensor and temperature sensor).
 * 2 Continuous rotating servos.
 * 1 Mini servo.
+
+## Quick Navigation
+
+[Examples](https://github.com/bq/ZUMJunior/wiki/Examples)
