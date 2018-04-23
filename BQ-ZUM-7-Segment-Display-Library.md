@@ -5,12 +5,14 @@ The library provides functions to displays characters, numbers and strings on th
 ## Typedef
 The library includes an enum typedefinition used as type for the return of several functions included.
 
-`typedef enum {`
-	`SEGMENT_OK,`
-	`SEGMENT_NOK_i2cport,`
-	`SEGMENT_NOK_config,`
-	`SEGMENT_I2C_fail`
-`} SegmentStat;`
+```
+typedef enum {
+	SEGMENT_OK,
+	SEGMENT_NOK_i2cport,
+	SEGMENT_NOK_config,
+	SEGMENT_I2C_fail
+} SegmentStat;
+```
 
 ## Public Functions
 
