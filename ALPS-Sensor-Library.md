@@ -6,7 +6,7 @@ The library provides functions to get ambient light in luxes and a proximity val
 ## Typedef
 The library includes an enum typedefinition used as type for the return of several functions included.
 
-```
+```C
 typedef enum {
 	ALPS_OK,
 	ALPS_NOK_i2cport,
