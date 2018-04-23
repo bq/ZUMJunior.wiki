@@ -5,7 +5,7 @@ The library provides functions to displays characters, numbers and strings on th
 ## Typedef
 The library includes an enum typedefinition used as type for the return of several functions included.
 
-```
+```C
 typedef enum {
 	SEGMENT_OK,
 	SEGMENT_NOK_i2cport,
