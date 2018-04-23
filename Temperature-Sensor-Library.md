@@ -16,13 +16,13 @@ typedef enum {
 
 ## Public Functions
 
-* [setup()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#setup)
-* [getTemp()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#getcolor)
+* [setup()](https://github.com/bq/ZUMJunior/wiki/Temperature-Sensor-Library#setup)
+* [getTemp()](https://github.com/bq/ZUMJunior/wiki/Temperature-Sensor-Library#gettemp)
 
 ### setup()
 **Description**
 
-Tries to run [begin()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#begin) function for 10 times.
+Tries to run [begin()](https://github.com/bq/ZUMJunior/wiki/Temperature-Sensor-Library#begin) function for 10 times.
 
 **Syntax**
 
@@ -55,8 +55,8 @@ float - Temperature
 
 ## Private Functions
 
-* [begin()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#begin)
-* [getID()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#writeregister)
+* [begin()](https://github.com/bq/ZUMJunior/wiki/Temperature-Sensor-Library#begin)
+* [getID()](https://github.com/bq/ZUMJunior/wiki/Temperature-Sensor-Library#getid)
 
 ### begin()
 **Description**
