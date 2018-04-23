@@ -1,6 +1,6 @@
 Welcome to the **ZUMJunior** wiki!
 
-This wiki is the main source of documentation for developers working with (or contributing to) the Zum Junior project. If this is your first time hearing about ZUM Junior, we recommend starting with the ZUM Junior website and the [bMaker website](http://bmaker.es/).
+This wiki is the main source of documentation for developers working with (or contributing to) the Zum Junior project. If this is your first time hearing about ZUM Junior, we recommend starting with the ZUM Junior website, [Bitbloq website](http://bitbloq.bq.com/#/) and the [bMaker website](http://bmaker.es/).
 
 ZUM Junior kit is made of the following components:
 * ZUM Junior board.
