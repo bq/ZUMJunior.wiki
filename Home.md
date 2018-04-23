@@ -14,7 +14,7 @@ ZUM Junior kit is made of the following components:
 
 ## Quick Navigation
 
-| Examples  | Libraries |
+| [Examples](https://github.com/bq/ZUMJunior/wiki/Examples) | [Libraries](https://github.com/bq/ZUMJunior/wiki/Libraries) |
 | ------------- | ------------- |
-| IMG | IMG |
-| [Examples](https://github.com/bq/ZUMJunior/wiki/Examples)  | [Libraries](https://github.com/bq/ZUMJunior/wiki/Libraries)  |
+| ![COGS](https://github.com/bq/ZUMJunior/raw/master/images/cogs.png) | ![BOOK](https://github.com/bq/ZUMJunior/raw/master/images/book.png) |
+| Examples showing how to use the modules and libraries. | Description of the libraries and functions included on them. |
