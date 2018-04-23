@@ -13,6 +13,16 @@ The library includes an enum typedefinition used as type for the return of sever
 `} SegmentStat;`
 
 ## Public Functions
+
+* [setup()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#setup)
+* [display()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#display)
+* [displayString()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#displaystring)
+* [displayInt()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#displayint)
+* [displayPos0()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#displaypos0)
+* [displayPos1()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#displaypos1)
+* [displayChar0()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#displaychar0)
+* [displayChar1()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#displaychar1)
+
 ### setup()
 **Description**
 
