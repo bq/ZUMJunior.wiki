@@ -15,7 +15,9 @@ The library includes an enum typedefinition used as type for the return of sever
 
 ## Public Functions
 
-* [setup()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#setup)
+* [setup()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#setup)
+* [getDistance()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#getdistance)
+* [getAL()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#getal)
 
 ### setup()
 **Description**
@@ -70,7 +72,9 @@ float - Ambient light value in lux.
 
 ## Private Functions
 
-* [begin()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#begin)
+* [begin()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#begin)
+* [writeRegister()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#writeregister)
+* [readRegister()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#readregister)
 
 ### begin()
 **Description**
