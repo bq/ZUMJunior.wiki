@@ -30,6 +30,24 @@ void.
 
 void.
 
+### display()
+**Description**
+
+Displays the arguments on display 1 and 0. Usefull to turn on and off the segments with binary numbers.
+
+**Syntax**
+
+segmentDisplay.display(disp1, disp0)
+
+**Parameters**
+
+uint8_t i_disp1 - Decades display
+uint8_t i_disp0 - Units display
+
+**Returns**
+
+void.
+
 ## Private Functions
 ### begin()
 **Description**
@@ -47,3 +65,38 @@ void.
 **Returns**
 
 SegmentStat
+
+### writeRegister()
+**Description**
+
+Writes to I2C registers on I2C to GPIO expander.
+
+**Syntax**
+
+segmentDisplay.writeRegister()
+
+**Parameters**
+
+uint8_t ui8_Reg - Register to write.
+uint8_t ui8_data - Data to write.
+
+**Returns**
+
+void.
+
+### readRegister()
+**Description**
+
+Reads I2C registers from I2C to GPIO expander.
+
+**Syntax**
+
+segmentDisplay.readRegister()
+
+**Parameters**
+
+uint8_t ui8_Reg - Register to read.
+
+**Returns**
+
+uint8_t Data read.
