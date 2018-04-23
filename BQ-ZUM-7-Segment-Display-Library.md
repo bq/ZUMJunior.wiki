@@ -26,7 +26,7 @@ The library includes an enum typedefinition used as type for the return of sever
 ### setup()
 **Description**
 
-Tries to run _begin_ function for 10 times.
+Tries to run [begin()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#begin) function for 10 times.
 
 **Syntax**
 
@@ -161,6 +161,11 @@ char c_disp1 - Character to display.
 void.
 
 ## Private Functions
+
+* [begin()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#begin)
+* [writeRegister()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#writeregister)
+* [readRegister()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#readregister)
+
 ### begin()
 **Description**
 
