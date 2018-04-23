@@ -24,7 +24,7 @@ typedef enum {
 ### setup()
 **Description**
 
-Tries to run [begin()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#begin) function for 10 times.
+Tries to run [begin()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#begin) function for 10 times.
 
 **Syntax**
 
