@@ -14,4 +14,7 @@ ZUM Junior kit is made of the following components:
 
 ## Quick Navigation
 
-[Examples](https://github.com/bq/ZUMJunior/wiki/Examples)
+| Examples  | Libraries |
+| ------------- | ------------- |
+| IMG | IMG |
+| [Examples](https://github.com/bq/ZUMJunior/wiki/Examples)  | [Libraries](https://github.com/bq/ZUMJunior/wiki/Libraries)  |
