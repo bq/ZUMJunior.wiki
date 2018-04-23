@@ -27,14 +27,14 @@ typedef enum{
 
 ## Public Functions
 
-* [setup()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#setup)
-* [getDistance()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#getdistance)
-* [getAL()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#getal)
+* [setup()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#setup)
+* [getColor()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#getcolor)
+* [whichColor()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#whichcolor)
 
 ### setup()
 **Description**
 
-Tries to run [begin()](https://github.com/bq/ZUMJunior/wiki/BQ-ZUM-7-Segment-Display-Library#begin) function for 10 times.
+Tries to run [begin()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#begin) function for 10 times.
 
 **Syntax**
 
@@ -87,9 +87,9 @@ Colors.
 
 ## Private Functions
 
-* [begin()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#begin)
-* [writeRegister()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#writeregister)
-* [readRegister()](https://github.com/bq/ZUMJunior/wiki/ALPS-Sensor-Library#readregister)
+* [begin()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#begin)
+* [writeRegister()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#writeregister)
+* [readRegister()](https://github.com/bq/ZUMJunior/wiki/Color-Sensor-Library#readregister)
 
 ### begin()
 **Description**
