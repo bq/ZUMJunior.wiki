@@ -9,8 +9,8 @@ These are brief explanations of the examples provided with ZUM Junior package.
 * Servo. Moves the shaft between 10ยบ and 170ยบ. On a continuous rotation servo, it moves in one direction and the opposite.
 * Slider. Displays the status of the slider peripheral attached on port 1.
 ## BQ ZUM 7 Segment Display
-* 7 Segment Characters. Display all characters on 7 segment display.
-* 7 Segment Segmetns. Shows how to turn on each segment on the 7 segment display.
+* [7 Segment Characters.](https://github.com/bq/ZUMJunior/wiki/7-Segment-Display-Characters)
+* [7 Segment Segments.](https://github.com/bq/ZUMJunior/wiki/7-Segment-Display-Segments)
 ## BQ ZUM Ambient Light & Proximity Sensor
 * Ambient Light Sensor. Get and display the ambient light in Lux through serial port.
 * Distance sensor. Get and display the value returned by the distance sensor.
