@@ -8,7 +8,7 @@ This example makes use of the [Temperature Sensor library](https://github.com/bq
 * Multiple Sensor module
 
 ### Circuit
-![](https://github.com/bq/ZUMJunior/blob/master/images/examples/Multi.PNG)
+![](https://github.com/bq/ZUMJunior/blob/master/images/examples/Multi_USB.PNG)
 
 ### Code
 ```C
