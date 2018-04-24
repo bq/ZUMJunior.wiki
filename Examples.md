@@ -1,4 +1,4 @@
-These are brief explanations of the examples provided with ZUM Junior package.
+Here you will find links to the examples provided on ZUM Junior package.
 ## BQ ZUM Junior Board
 * Button. Displays on serial port the status of a button attached to port 2.
 * Buzzer. Plays all the musical notes in the buzzer.
@@ -18,4 +18,4 @@ These are brief explanations of the examples provided with ZUM Junior package.
 * [Color Sensor](https://github.com/bq/ZUMJunior/wiki/Color-Sensor).
 * [Which color](https://github.com/bq/ZUMJunior/wiki/Which-color).
 ## BQ ZUM Temperature Sensor
-* Example on how to get the temperature from sensor attached to port A.
+* [Temperature sensor](https://github.com/bq/ZUMJunior/wiki/Temperature-Sensor).
