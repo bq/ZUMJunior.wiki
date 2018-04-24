@@ -1,13 +1,13 @@
 Here you will find links to the examples provided on ZUM Junior package.
 ## BQ ZUM Junior Board
-* Button. Displays on serial port the status of a button attached to port 2.
-* Buzzer. Plays all the musical notes in the buzzer.
-* LED. Turns on and off a LED peripheral attached on port 2.
-* Multi. Displays all data gathered from multi sensor peripheral.
-* RGB LED. Turns on and off the embedded RGB LED on the board.
-* Rotation Servo. Moves a servo attached on port 2. On continuous rotation servo this is full speed in one direction. In mini servo, it sets the angle of the shaft to 180.
-* Servo. Moves the shaft between 10º and 170º. On a continuous rotation servo, it moves in one direction and the opposite.
-* Slider. Displays the status of the slider peripheral attached on port 1.
+* [Push Button](https://github.com/bq/ZUMJunior/wiki/Push-Button).
+* [Buzzer](https://github.com/bq/ZUMJunior/wiki/Buzzer).
+* [LED](https://github.com/bq/ZUMJunior/wiki/LED).
+* [Multi](https://github.com/bq/ZUMJunior/wiki/Multi-Sensor).
+* [RGB LED](https://github.com/bq/ZUMJunior/wiki/RGB-LED).
+* [Continuous Rotating Servo](https://github.com/bq/ZUMJunior/wiki/Continuous-rotating-servo).
+* [Servo](https://github.com/bq/ZUMJunior/wiki/Servo)
+* [Slider switch](https://github.com/bq/ZUMJunior/wiki/Slider-switch).
 ## BQ ZUM 7 Segment Display
 * [7 Segment Characters.](https://github.com/bq/ZUMJunior/wiki/7-Segment-Display-Characters)
 * [7 Segment Segments.](https://github.com/bq/ZUMJunior/wiki/7-Segment-Display-Segments)
