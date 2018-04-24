@@ -13,7 +13,7 @@ These are brief explanations of the examples provided with ZUM Junior package.
 * [7 Segment Segments.](https://github.com/bq/ZUMJunior/wiki/7-Segment-Display-Segments)
 ## BQ ZUM Ambient Light & Proximity Sensor
 * [Ambient Light Sensor](https://github.com/bq/ZUMJunior/wiki/Ambient-Light-Sensor)
-* Distance sensor. Get and display the value returned by the distance sensor.
+* [Distance sensor](https://github.com/bq/ZUMJunior/wiki/Distance-Sensor).
 ## BQ ZUM Color Sensor
 * Color Sensor. Get and display the color sensor measuremnts through serial port.
 * Which color. Example on how to use "whichColor" method to obtain Red, Green, Blue, White or Black.
