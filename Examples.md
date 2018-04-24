@@ -16,6 +16,6 @@ These are brief explanations of the examples provided with ZUM Junior package.
 * [Distance sensor](https://github.com/bq/ZUMJunior/wiki/Distance-Sensor).
 ## BQ ZUM Color Sensor
 * [Color Sensor](https://github.com/bq/ZUMJunior/wiki/Color-Sensor).
-* Which color. Example on how to use "whichColor" method to obtain Red, Green, Blue, White or Black.
+* [Which color](https://github.com/bq/ZUMJunior/wiki/Which-color).
 ## BQ ZUM Temperature Sensor
 * Example on how to get the temperature from sensor attached to port A.
