@@ -3,11 +3,11 @@
 
 It is the brain of the board. Its function is send and receive information. The following pins are available for the final user:
 
-- D3, D5, D6, D9, D22 y D23. These pins send and receive digital signals, either at high level (5V) or at low level (0V).
+- Digital pins: D3, D5, D6, D9, D22 y D23. These pins send and receive digital signals, either at high level (5V) or at low level (0V).
 
-- A0, A1, A2, A3, A4, A5. These pins also send and receive analog signals, that is, they are capable to manage intermediate values between 0V and 5V.
+- Analog pins: A0, A1, A2, A3, A4, A5. These pins also send and receive analog signals, that is, they are capable to manage intermediate values between 0V and 5V.
 
-- I2C. The A4, D22 (SDA) and A5, D23 (SCL) pins, can also be used as I2C communication pins.
+- I2C pins: The A4, D22 (SDA) and A5, D23 (SCL) pins, can also be used as I2C communication pins.
 
 ### 2. Power Supply:
 -	Power Jack: Through this connector, we power supply the board. The input voltage is in the range from 6V to 15V. 
