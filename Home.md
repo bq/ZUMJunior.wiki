@@ -17,4 +17,4 @@ ZUM Junior kit is made of the following components:
 | [Examples](https://github.com/bq/ZUMJunior/wiki/Examples) | [Libraries](https://github.com/bq/ZUMJunior/wiki/Libraries) | [Hardware](https://github.com/bq/ZUMJunior/wiki/Hardware)|
 | ------------- | ------------- | ------------- |
 | <p align="center">![COGS](https://github.com/bq/ZUMJunior/raw/master/images/cogs.png)</p> | <p align="center">![BOOK](https://github.com/bq/ZUMJunior/raw/master/images/book.png)</p> | <p align="center">![MCU](https://github.com/bq/ZUMJunior/raw/master/images/MCU.png)</p> | 
-| Examples showing how to use the modules and libraries. | Description of the libraries and functions included on them. |  Description of the main hardware components on the board. |
+| Examples showing how to use the modules and libraries. | Description of the libraries and functions included on them. |  Description of the main hardware components. |
