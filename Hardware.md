@@ -23,7 +23,7 @@ This component is incharged of the data transfer when the USB cable is connected
 Like external satellites included in the Zum Kit Junior, you can configure and program the following on board mounted components:
 -	Buzzer. You must set the buzzing frequency to obtain the desired tone.
 -	RGB LED. It means red, green and blue LEDs. Combines these three colors to produce the desired final color.
-### 6. Conectores RJ9:
+### 6. RJ9 Connectors:
 Six RJ9 connectors are installed. They allow the connection of satellites that are included in the Zum Kit Junior. These connectors are numbered and its configuration is the following from right to left:
 - Connector 1: 5V, D6, A1, GND.
 - Connector 2: 5V, D5, A0, GND.
