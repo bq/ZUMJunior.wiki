@@ -31,3 +31,7 @@ Six RJ9 connectors are installed. They allow the connection of satellites that a
 - Connector 4: 5V, D9, A2, GND.
 - Connector A: 5V, A4/SDA, A5/SCL, GND.
 - Connector B: 5V, D22/SDA, D23/SCL, GND.
+
+## Optiboot
+To build optiboot for ZUM Junior the Optiboot must make with the following command:
+make atmega328pb LED=D2
